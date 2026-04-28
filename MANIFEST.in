@@ -1,0 +1,5 @@
+include config.yaml.example
+include requirements.txt
+include data/taxonomy/taxonomy.json
+include data/paper_cards/example.md
+recursive-include scripts *.py

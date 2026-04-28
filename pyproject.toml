@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "paper-brain"
+version = "0.1.0"
+description = "Local-only research paper processing pipeline for offline academic literature analysis"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "paper-brain contributors"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "openai>=1.0.0",
+    "PyMuPDF>=1.23.0",
+    "pyyaml>=6.0",
+    "tenacity>=8.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/paper-brain"
+Repository = "https://github.com/your-username/paper-brain"
+
+[project.scripts]
+paper-brain = "paper_brain.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"paper_brain" = ["py.typed"]

@@ -1,0 +1,33 @@
+# paper-brain configuration
+# Copy this file to config.yaml and adjust paths for your environment.
+
+llm:
+  # Your local OpenAI-compatible LLM endpoint
+  base_url: "http://127.0.0.1:8080/v1"
+  api_key: "your-api-key-here"
+  model: "your-model-name.gguf"
+  temperature: 0.2
+  top_p: 0.8
+  # High max_tokens recommended for reasoning models (CoT + final output)
+  max_tokens: 8192
+  timeout: 600       # seconds
+  max_retries: 3
+
+paths:
+  papers_in: "data/papers_in"
+  paper_cards: "data/paper_cards"
+  taxonomy: "data/taxonomy"
+  graph: "data/graph"
+  logs: "data/logs"
+
+chunking:
+  # For short papers (<20K chars), single-call mode is used.
+  # When chunking is needed, larger chunks reduce total API calls.
+  max_chunk_size: 8000
+  overlap: 100
+
+pipeline:
+  # If true, skip papers that already have a card
+  skip_existing: true
+  # If true, log every LLM API call
+  log_api_calls: true

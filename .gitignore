@@ -1,0 +1,34 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Generated data (example data is tracked, real runs go here)
+data/paper_cards/
+data/graph/
+data/logs/
+data/papers_in/
+
+# Config
+config.yaml
+.env
+
+# Build artifacts
+dist/
+*.egg-info/
+build/
